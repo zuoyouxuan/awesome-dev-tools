@@ -37,6 +37,7 @@ _Browser-based tools that need no installation._
 
 - [**Calnex**](https://calnex.pro) — 147+ online utilities for developers: unit converters, base/radix converter, QR code generator, JSON tools, and more. All run locally — zero data upload. 12 languages.
 - [CyberChef](https://gchq.github.io/CyberChef/) — The Cyber Swiss Army Knife: encryption, encoding, compression, and data analysis.
+- [FairValid](https://fairvalid.com) — Hosted email-address and CSV-list verification; account required, with 300 shared free credits monthly and paid usage above the allowance.
 - [JSON Formatter & Validator](https://jsonformatter.curiousconcept.com/) — JSON pretty-print and validation.
 - [DevDocs](https://devdocs.io/) — API documentation browser for 100+ frameworks.
 - [Regex101](https://regex101.com/) — Online regex tester with debugger and explainer.
