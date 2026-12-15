@@ -66,6 +66,7 @@ _Browser-based tools that need no installation._
 ## Testing & Debugging
 
 - [Playwright](https://playwright.dev/) — Cross-browser end-to-end testing framework.
+- [Project Ready](https://github.com/uniqueopensource/project-ready) — Checks a Node.js project for missing dependencies, incompatible Node versions, and missing environment variables before handoff.
 - [Vitest](https://vitest.dev/) — Blazing fast unit test framework for Vite projects.
 - [Selenium](https://www.selenium.dev/) — Browser automation for testing.
 - [ngrok](https://ngrok.com/) — Secure introspectable tunnels to localhost.
