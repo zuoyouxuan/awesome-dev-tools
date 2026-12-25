@@ -66,6 +66,7 @@ _Browser-based tools that need no installation._
 ## Testing & Debugging
 
 - [Playwright](https://playwright.dev/) — Cross-browser end-to-end testing framework.
+- [Prism](https://thamaraiselvans2005.github.io/prism/#catalog-demo) — Check translation JSON files for missing messages and changed placeholders.
 - [Vitest](https://vitest.dev/) — Blazing fast unit test framework for Vite projects.
 - [Selenium](https://www.selenium.dev/) — Browser automation for testing.
 - [ngrok](https://ngrok.com/) — Secure introspectable tunnels to localhost.
